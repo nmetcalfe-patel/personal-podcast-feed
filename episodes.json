@@ -318,5 +318,15 @@
     "filename": "digest-2026-11-09_counting-the-wrong-thing.mp3",
     "duration_seconds": 500,
     "file_size_bytes": 3321140
+  },
+  {
+    "guid": "main-2026-11-16_the-week-before-pricing",
+    "show": "main",
+    "title": "The Week Before Pricing",
+    "pub_date": "2026-11-16T06:30:00+01:00",
+    "description": "Running order: - Anthropic's IPO terms: the price range, the placement and the valuation - Nvidia's board investigation into its chief executive - UK economic growth for the third quarter - Ukraine: Abu Dhabi, Moscow and Dublin in three days - Iran, Hormuz and oil - Quick-fire: AI, tech, UK politics, Microsoft",
+    "filename": "main-2026-11-16_the-week-before-pricing.mp3",
+    "duration_seconds": 814,
+    "file_size_bytes": 5549036
   }
 ]

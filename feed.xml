@@ -6,7 +6,7 @@
     <atom:link href="https://nmetcalfe-patel.github.io/personal-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <description>A self-tuning personal news podcast, hosted by Priya (tech &amp; AI), Jim (business &amp; economy) and Nell (politics &amp; the world) — plus a shorter personal digest and on-demand deep dives.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 09 Nov 2026 07:33:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 16 Nov 2026 06:43:46 +0000</lastBuildDate>
     <itunes:author>Priya, Jim &amp; Nell</itunes:author>
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
@@ -17,6 +17,15 @@
       <title>Personal Podcast</title>
       <link>https://nmetcalfe-patel.github.io/personal-podcast-feed</link>
     </image>
+    <item>
+      <title>[Main] The Week Before Pricing</title>
+      <description>Running order: - Anthropic's IPO terms: the price range, the placement and the valuation - Nvidia's board investigation into its chief executive - UK economic growth for the third quarter - Ukraine: Abu Dhabi, Moscow and Dublin in three days - Iran, Hormuz and oil - Quick-fire: AI, tech, UK politics, Microsoft</description>
+      <pubDate>Mon, 16 Nov 2026 06:30:00 +0100</pubDate>
+      <guid isPermaLink="false">main-2026-11-16_the-week-before-pricing</guid>
+      <enclosure url="https://nmetcalfe-patel.github.io/personal-podcast-feed/episodes/main-2026-11-16_the-week-before-pricing.mp3" length="5549036" type="audio/mpeg" />
+      <itunes:duration>814</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[Digest] Counting the Wrong Thing</title>
       <description>Running order: tokens and why counting them misleads; a bug-hunting model that found far more than anyone could fix, and four Uber rides booked by agents; Anthropic's filing and the data centre votes; Jack Daniel's and YouTube as lessons in knowing your business; a pre-mortem prompt for next year's plan; also landed in the inbox.</description>
