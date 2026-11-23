@@ -328,5 +328,15 @@
     "filename": "main-2026-11-16_the-week-before-pricing.mp3",
     "duration_seconds": 814,
     "file_size_bytes": 5549036
+  },
+  {
+    "guid": "main-2026-11-23_above-the-range",
+    "show": "main",
+    "title": "Above the Range",
+    "pub_date": "2026-11-23T06:30:00+01:00",
+    "description": "Running order: - Anthropic's record share sale: priced above range, first day of trading - The US rule on remote access to AI chips, and the Trump–Xi meeting in Shenzhen - Nvidia: a new interim chief executive and a very large quarter - UK inflation and the jobs data - Microsoft Ignite: Copilot, agents and Dynamics - Quick-fire: AI, tech, world, UK politics, Microsoft",
+    "filename": "main-2026-11-23_above-the-range.mp3",
+    "duration_seconds": 824,
+    "file_size_bytes": 5616932
   }
 ]

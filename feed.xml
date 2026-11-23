@@ -6,7 +6,7 @@
     <atom:link href="https://nmetcalfe-patel.github.io/personal-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <description>A self-tuning personal news podcast, hosted by Priya (tech &amp; AI), Jim (business &amp; economy) and Nell (politics &amp; the world) — plus a shorter personal digest and on-demand deep dives.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 16 Nov 2026 06:43:46 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 06:41:41 +0000</lastBuildDate>
     <itunes:author>Priya, Jim &amp; Nell</itunes:author>
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
@@ -17,6 +17,15 @@
       <title>Personal Podcast</title>
       <link>https://nmetcalfe-patel.github.io/personal-podcast-feed</link>
     </image>
+    <item>
+      <title>[Main] Above the Range</title>
+      <description>Running order: - Anthropic's record share sale: priced above range, first day of trading - The US rule on remote access to AI chips, and the Trump–Xi meeting in Shenzhen - Nvidia: a new interim chief executive and a very large quarter - UK inflation and the jobs data - Microsoft Ignite: Copilot, agents and Dynamics - Quick-fire: AI, tech, world, UK politics, Microsoft</description>
+      <pubDate>Mon, 23 Nov 2026 06:30:00 +0100</pubDate>
+      <guid isPermaLink="false">main-2026-11-23_above-the-range</guid>
+      <enclosure url="https://nmetcalfe-patel.github.io/personal-podcast-feed/episodes/main-2026-11-23_above-the-range.mp3" length="5616932" type="audio/mpeg" />
+      <itunes:duration>824</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[Main] The Week Before Pricing</title>
       <description>Running order: - Anthropic's IPO terms: the price range, the placement and the valuation - Nvidia's board investigation into its chief executive - UK economic growth for the third quarter - Ukraine: Abu Dhabi, Moscow and Dublin in three days - Iran, Hormuz and oil - Quick-fire: AI, tech, UK politics, Microsoft</description>
