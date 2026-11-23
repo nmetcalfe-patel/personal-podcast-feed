@@ -338,5 +338,15 @@
     "filename": "main-2026-11-23_above-the-range.mp3",
     "duration_seconds": 824,
     "file_size_bytes": 5616932
+  },
+  {
+    "guid": "digest-2026-11-23_who-says-yes",
+    "show": "digest",
+    "title": "Who Says Yes",
+    "pub_date": "2026-11-23T07:15:00+01:00",
+    "description": "Running order: what Anthropic's accounts say once you strip out the paper loss; a mathematics claim checked by a computer and the question of who signs off on AI's work; a bank that holds you responsible for your AI agent; why Britain doesn't build frontier models; a cereal price war and a meal kit maths lesson; a bonus pool formula that protects January's cash; also landed in the inbox.",
+    "filename": "digest-2026-11-23_who-says-yes.mp3",
+    "duration_seconds": 554,
+    "file_size_bytes": 3633380
   }
 ]
