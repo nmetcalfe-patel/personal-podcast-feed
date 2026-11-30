@@ -348,5 +348,15 @@
     "filename": "digest-2026-11-23_who-says-yes.mp3",
     "duration_seconds": 554,
     "file_size_bytes": 3633380
+  },
+  {
+    "guid": "main-2026-11-30_closed-strait-open-questions",
+    "show": "main",
+    "title": "Closed Strait, Open Questions",
+    "pub_date": "2026-11-30T06:30:00+01:00",
+    "description": "Running order: - A Riemann hypothesis proof that a computer has checked - Hormuz: closed, open, or both - Nvidia's former chief executive and Congress - Where your prompts actually go: the canary-token study - SpaceX data centres and who pays for the power - Burnham's ten-year plan - Quick-fire: AI, jobs, Microsoft, world, UK economy",
+    "filename": "main-2026-11-30_closed-strait-open-questions.mp3",
+    "duration_seconds": 1023,
+    "file_size_bytes": 7075412
   }
 ]
