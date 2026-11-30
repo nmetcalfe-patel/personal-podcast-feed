@@ -6,7 +6,7 @@
     <atom:link href="https://nmetcalfe-patel.github.io/personal-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <description>A self-tuning personal news podcast, hosted by Priya (tech &amp; AI), Jim (business &amp; economy) and Nell (politics &amp; the world) — plus a shorter personal digest and on-demand deep dives.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 30 Nov 2026 06:44:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:32:19 +0000</lastBuildDate>
     <itunes:author>Priya, Jim &amp; Nell</itunes:author>
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
@@ -17,6 +17,15 @@
       <title>Personal Podcast</title>
       <link>https://nmetcalfe-patel.github.io/personal-podcast-feed</link>
     </image>
+    <item>
+      <title>[Digest] Who Holds the Seat</title>
+      <description>Running order: Nvidia's chief executive is back after eleven days; Claude reviewing code and what that does to AI code review start-ups; data centres in orbit; OpenAI's run of research results; Meta's AI chats feeding its ads; the AI labs moving into the apps built on their models; Circuit City and the expert staff it let go; Hooters and the debt that ate the upkeep; a December plan for selling to people you already know; also landed in the inbox.</description>
+      <pubDate>Mon, 30 Nov 2026 07:15:00 +0100</pubDate>
+      <guid isPermaLink="false">digest-2026-11-30_who-holds-the-seat</guid>
+      <enclosure url="https://nmetcalfe-patel.github.io/personal-podcast-feed/episodes/digest-2026-11-30_who-holds-the-seat.mp3" length="3601724" type="audio/mpeg" />
+      <itunes:duration>556</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[Main] Closed Strait, Open Questions</title>
       <description>Running order: - A Riemann hypothesis proof that a computer has checked - Hormuz: closed, open, or both - Nvidia's former chief executive and Congress - Where your prompts actually go: the canary-token study - SpaceX data centres and who pays for the power - Burnham's ten-year plan - Quick-fire: AI, jobs, Microsoft, world, UK economy</description>

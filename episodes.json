@@ -358,5 +358,15 @@
     "filename": "main-2026-11-30_closed-strait-open-questions.mp3",
     "duration_seconds": 1023,
     "file_size_bytes": 7075412
+  },
+  {
+    "guid": "digest-2026-11-30_who-holds-the-seat",
+    "show": "digest",
+    "title": "Who Holds the Seat",
+    "pub_date": "2026-11-30T07:15:00+01:00",
+    "description": "Running order: Nvidia's chief executive is back after eleven days; Claude reviewing code and what that does to AI code review start-ups; data centres in orbit; OpenAI's run of research results; Meta's AI chats feeding its ads; the AI labs moving into the apps built on their models; Circuit City and the expert staff it let go; Hooters and the debt that ate the upkeep; a December plan for selling to people you already know; also landed in the inbox.",
+    "filename": "digest-2026-11-30_who-holds-the-seat.mp3",
+    "duration_seconds": 556,
+    "file_size_bytes": 3601724
   }
 ]
