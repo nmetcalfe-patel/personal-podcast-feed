@@ -368,5 +368,15 @@
     "filename": "digest-2026-11-30_who-holds-the-seat.mp3",
     "duration_seconds": 556,
     "file_size_bytes": 3601724
+  },
+  {
+    "guid": "main-2026-12-07_pacing-the-frontier",
+    "show": "main",
+    "title": "Pacing the Frontier",
+    "pub_date": "2026-12-07T06:30:00+01:00",
+    "description": "Running order: - Anthropic delays its next model and asks for a legal speed limit - AI labs, cryptography and the post-quantum warning - Nvidia's chief executive in the Senate, and the row over Commerce - The Bank of England and the December rate decision - Quick-fire: Hormuz, AI funding, chips, Microsoft partners, UK politics",
+    "filename": "main-2026-12-07_pacing-the-frontier.mp3",
+    "duration_seconds": 1313,
+    "file_size_bytes": 8963612
   }
 ]

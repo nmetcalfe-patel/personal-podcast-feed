@@ -6,7 +6,7 @@
     <atom:link href="https://nmetcalfe-patel.github.io/personal-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <description>A self-tuning personal news podcast, hosted by Priya (tech &amp; AI), Jim (business &amp; economy) and Nell (politics &amp; the world) — plus a shorter personal digest and on-demand deep dives.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:32:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:46:47 +0000</lastBuildDate>
     <itunes:author>Priya, Jim &amp; Nell</itunes:author>
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
@@ -17,6 +17,15 @@
       <title>Personal Podcast</title>
       <link>https://nmetcalfe-patel.github.io/personal-podcast-feed</link>
     </image>
+    <item>
+      <title>[Main] Pacing the Frontier</title>
+      <description>Running order: - Anthropic delays its next model and asks for a legal speed limit - AI labs, cryptography and the post-quantum warning - Nvidia's chief executive in the Senate, and the row over Commerce - The Bank of England and the December rate decision - Quick-fire: Hormuz, AI funding, chips, Microsoft partners, UK politics</description>
+      <pubDate>Mon, 07 Dec 2026 06:30:00 +0100</pubDate>
+      <guid isPermaLink="false">main-2026-12-07_pacing-the-frontier</guid>
+      <enclosure url="https://nmetcalfe-patel.github.io/personal-podcast-feed/episodes/main-2026-12-07_pacing-the-frontier.mp3" length="8963612" type="audio/mpeg" />
+      <itunes:duration>1313</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[Digest] Who Holds the Seat</title>
       <description>Running order: Nvidia's chief executive is back after eleven days; Claude reviewing code and what that does to AI code review start-ups; data centres in orbit; OpenAI's run of research results; Meta's AI chats feeding its ads; the AI labs moving into the apps built on their models; Circuit City and the expert staff it let go; Hooters and the debt that ate the upkeep; a December plan for selling to people you already know; also landed in the inbox.</description>
