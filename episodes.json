@@ -378,5 +378,15 @@
     "filename": "main-2026-12-07_pacing-the-frontier.mp3",
     "duration_seconds": 1313,
     "file_size_bytes": 8963612
+  },
+  {
+    "guid": "digest-2026-12-07_works-without-me",
+    "show": "digest",
+    "title": "Works Without Me",
+    "pub_date": "2026-12-07T07:15:00+01:00",
+    "description": "Running order: the post-quantum encryption warning from eight tech giants; Britain, copyright and the missing frontier model; a hedge fund that was right about AI and still lost two-thirds; Nvidia and SpaceX supercomputers in orbit; Amodei's second essay on pacing the frontier; Orangetheory and the business that runs without its founder; Nissan buying market share; six animals for leading through a scary month; also landed in the inbox.",
+    "filename": "digest-2026-12-07_works-without-me.mp3",
+    "duration_seconds": 561,
+    "file_size_bytes": 3650492
   }
 ]

@@ -6,7 +6,7 @@
     <atom:link href="https://nmetcalfe-patel.github.io/personal-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <description>A self-tuning personal news podcast, hosted by Priya (tech &amp; AI), Jim (business &amp; economy) and Nell (politics &amp; the world) — plus a shorter personal digest and on-demand deep dives.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:46:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:32:41 +0000</lastBuildDate>
     <itunes:author>Priya, Jim &amp; Nell</itunes:author>
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
@@ -17,6 +17,15 @@
       <title>Personal Podcast</title>
       <link>https://nmetcalfe-patel.github.io/personal-podcast-feed</link>
     </image>
+    <item>
+      <title>[Digest] Works Without Me</title>
+      <description>Running order: the post-quantum encryption warning from eight tech giants; Britain, copyright and the missing frontier model; a hedge fund that was right about AI and still lost two-thirds; Nvidia and SpaceX supercomputers in orbit; Amodei's second essay on pacing the frontier; Orangetheory and the business that runs without its founder; Nissan buying market share; six animals for leading through a scary month; also landed in the inbox.</description>
+      <pubDate>Mon, 07 Dec 2026 07:15:00 +0100</pubDate>
+      <guid isPermaLink="false">digest-2026-12-07_works-without-me</guid>
+      <enclosure url="https://nmetcalfe-patel.github.io/personal-podcast-feed/episodes/digest-2026-12-07_works-without-me.mp3" length="3650492" type="audio/mpeg" />
+      <itunes:duration>561</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[Main] Pacing the Frontier</title>
       <description>Running order: - Anthropic delays its next model and asks for a legal speed limit - AI labs, cryptography and the post-quantum warning - Nvidia's chief executive in the Senate, and the row over Commerce - The Bank of England and the December rate decision - Quick-fire: Hormuz, AI funding, chips, Microsoft partners, UK politics</description>
