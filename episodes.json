@@ -388,5 +388,15 @@
     "filename": "digest-2026-12-07_works-without-me.mp3",
     "duration_seconds": 561,
     "file_size_bytes": 3650492
+  },
+  {
+    "guid": "main-2026-12-14_the-meter-is-running",
+    "show": "main",
+    "title": "The Meter Is Running",
+    "pub_date": "2026-12-14T06:30:00+01:00",
+    "description": "Running order: OpenAI's GPT six point three Astra and its safety card; Anthropic's updated risk report; Nvidia, Congress and the export-control squeeze; AI and the November job-cuts data; the Strait of Hormuz and Iran's two-year ban; the Bank of England's split decision this week; the Prime Minister's ten-year plan; Microsoft's new metering for Dynamics 365 agents; then the quick-fire round across AI, tech, geopolitics and Microsoft.",
+    "filename": "main-2026-12-14_the-meter-is-running.mp3",
+    "duration_seconds": 1636,
+    "file_size_bytes": 11208644
   }
 ]
