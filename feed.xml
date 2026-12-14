@@ -6,7 +6,7 @@
     <atom:link href="https://nmetcalfe-patel.github.io/personal-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <description>A self-tuning personal news podcast, hosted by Priya (tech &amp; AI), Jim (business &amp; economy) and Nell (politics &amp; the world) — plus a shorter personal digest and on-demand deep dives.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:48:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:32:28 +0000</lastBuildDate>
     <itunes:author>Priya, Jim &amp; Nell</itunes:author>
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
@@ -17,6 +17,15 @@
       <title>Personal Podcast</title>
       <link>https://nmetcalfe-patel.github.io/personal-podcast-feed</link>
     </image>
+    <item>
+      <title>[Digest] Okay Is Not Okay</title>
+      <description>Running order: Nvidia's smuggling admission and the Senate hearing; Tesla's robot bet and what it means for hiring; Bill Gates on open-weight models; mathematicians versus AI; the Cybertruck and the "hell yes or no" rule; Grey Goose and the price that was the product; redesigning your own job for the new year; also landed in the inbox.</description>
+      <pubDate>Mon, 14 Dec 2026 07:15:00 +0100</pubDate>
+      <guid isPermaLink="false">digest-2026-12-14_okay-is-not-okay</guid>
+      <enclosure url="https://nmetcalfe-patel.github.io/personal-podcast-feed/episodes/digest-2026-12-14_okay-is-not-okay.mp3" length="3448940" type="audio/mpeg" />
+      <itunes:duration>525</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[Main] The Meter Is Running</title>
       <description>Running order: OpenAI's GPT six point three Astra and its safety card; Anthropic's updated risk report; Nvidia, Congress and the export-control squeeze; AI and the November job-cuts data; the Strait of Hormuz and Iran's two-year ban; the Bank of England's split decision this week; the Prime Minister's ten-year plan; Microsoft's new metering for Dynamics 365 agents; then the quick-fire round across AI, tech, geopolitics and Microsoft.</description>

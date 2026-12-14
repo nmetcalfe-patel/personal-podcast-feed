@@ -398,5 +398,15 @@
     "filename": "main-2026-12-14_the-meter-is-running.mp3",
     "duration_seconds": 1636,
     "file_size_bytes": 11208644
+  },
+  {
+    "guid": "digest-2026-12-14_okay-is-not-okay",
+    "show": "digest",
+    "title": "Okay Is Not Okay",
+    "pub_date": "2026-12-14T07:15:00+01:00",
+    "description": "Running order: Nvidia's smuggling admission and the Senate hearing; Tesla's robot bet and what it means for hiring; Bill Gates on open-weight models; mathematicians versus AI; the Cybertruck and the \"hell yes or no\" rule; Grey Goose and the price that was the product; redesigning your own job for the new year; also landed in the inbox.",
+    "filename": "digest-2026-12-14_okay-is-not-okay.mp3",
+    "duration_seconds": 525,
+    "file_size_bytes": 3448940
   }
 ]
