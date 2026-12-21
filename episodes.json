@@ -408,5 +408,15 @@
     "filename": "digest-2026-12-14_okay-is-not-okay.mp3",
     "duration_seconds": 525,
     "file_size_bytes": 3448940
+  },
+  {
+    "guid": "main-2026-12-21_whose-call-is-it",
+    "show": "main",
+    "title": "Whose Call Is It",
+    "pub_date": "2026-12-21T06:30:00+01:00",
+    "description": "Running order: four US states sue the frontier AI labs; Nvidia, China and the Commerce Secretary's Senate hearing; Britain blames Russia for an attack on an energy generator; the new numbers on AI and entry-level jobs; the Strait of Hormuz; the Bank of England's split hold; the Prime Minister's ten-year plan and who pays for it; then the quick-fire round across AI, tech, geopolitics and Microsoft.",
+    "filename": "main-2026-12-21_whose-call-is-it.mp3",
+    "duration_seconds": 1537,
+    "file_size_bytes": 10466900
   }
 ]

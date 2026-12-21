@@ -6,7 +6,7 @@
     <atom:link href="https://nmetcalfe-patel.github.io/personal-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <description>A self-tuning personal news podcast, hosted by Priya (tech &amp; AI), Jim (business &amp; economy) and Nell (politics &amp; the world) — plus a shorter personal digest and on-demand deep dives.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:32:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:58:17 +0000</lastBuildDate>
     <itunes:author>Priya, Jim &amp; Nell</itunes:author>
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
@@ -17,6 +17,15 @@
       <title>Personal Podcast</title>
       <link>https://nmetcalfe-patel.github.io/personal-podcast-feed</link>
     </image>
+    <item>
+      <title>[Main] Whose Call Is It</title>
+      <description>Running order: four US states sue the frontier AI labs; Nvidia, China and the Commerce Secretary's Senate hearing; Britain blames Russia for an attack on an energy generator; the new numbers on AI and entry-level jobs; the Strait of Hormuz; the Bank of England's split hold; the Prime Minister's ten-year plan and who pays for it; then the quick-fire round across AI, tech, geopolitics and Microsoft.</description>
+      <pubDate>Mon, 21 Dec 2026 06:30:00 +0100</pubDate>
+      <guid isPermaLink="false">main-2026-12-21_whose-call-is-it</guid>
+      <enclosure url="https://nmetcalfe-patel.github.io/personal-podcast-feed/episodes/main-2026-12-21_whose-call-is-it.mp3" length="10466900" type="audio/mpeg" />
+      <itunes:duration>1537</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[Digest] Okay Is Not Okay</title>
       <description>Running order: Nvidia's smuggling admission and the Senate hearing; Tesla's robot bet and what it means for hiring; Bill Gates on open-weight models; mathematicians versus AI; the Cybertruck and the "hell yes or no" rule; Grey Goose and the price that was the product; redesigning your own job for the new year; also landed in the inbox.</description>
