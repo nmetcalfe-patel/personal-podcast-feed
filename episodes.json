@@ -418,5 +418,15 @@
     "filename": "main-2026-12-21_whose-call-is-it.mp3",
     "duration_seconds": 1537,
     "file_size_bytes": 10466900
+  },
+  {
+    "guid": "digest-2026-12-21_going-around-the-problem",
+    "show": "digest",
+    "title": "Going Around the Problem",
+    "pub_date": "2026-12-21T07:15:00+01:00",
+    "description": "Running order: Microsoft's warning about AI agents and the Hugging Face break-in; Bill Gates and open weights, one week on; AI memory chips and car factories; the Colonel who sold KFC and hated the gravy; how IKEA got round a boycott; also landed in the inbox.",
+    "filename": "digest-2026-12-21_going-around-the-problem.mp3",
+    "duration_seconds": 537,
+    "file_size_bytes": 3482348
   }
 ]
