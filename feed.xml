@@ -6,7 +6,7 @@
     <atom:link href="https://nmetcalfe-patel.github.io/personal-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <description>A self-tuning personal news podcast, hosted by Priya (tech &amp; AI), Jim (business &amp; economy) and Nell (politics &amp; the world) — plus a shorter personal digest and on-demand deep dives.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:51:21 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:31:17 +0000</lastBuildDate>
     <itunes:author>Priya, Jim &amp; Nell</itunes:author>
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
@@ -17,6 +17,15 @@
       <title>Personal Podcast</title>
       <link>https://nmetcalfe-patel.github.io/personal-podcast-feed</link>
     </image>
+    <item>
+      <title>[Digest] What's Left If the Model Is Free</title>
+      <description>Running order: a founder marks their own AI predictions (agencies, software, what survives a better model); Claude's Explore page and ChatGPT's Skydive; writing with AI and an update on the "AI slows developers" study; the Stanley Quencher; Anthropic's agent hours; a UK data centre plan and a US data centre tax; quick rundown.</description>
+      <pubDate>Mon, 28 Dec 2026 07:15:00 +0100</pubDate>
+      <guid isPermaLink="false">digest-2026-12-28_whats-left-if-the-model-is-free</guid>
+      <enclosure url="https://nmetcalfe-patel.github.io/personal-podcast-feed/episodes/digest-2026-12-28_whats-left-if-the-model-is-free.mp3" length="3824756" type="audio/mpeg" />
+      <itunes:duration>579</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[Main] Nobody Signed Off</title>
       <description>Running order: a chip export bill becomes law without the President's signature; how well AI agents are being watched; who should regulate the AI labs; cracks in the money behind the AI build-out; a wave of AI-assisted cyberattacks; Lebanon and the Strait of Hormuz; Ukraine after the Christmas truce; a weaker picture for the British economy; the plan to abolish the House of Lords; Microsoft deadlines this week; then the quick-fire round.</description>

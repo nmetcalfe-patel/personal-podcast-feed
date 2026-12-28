@@ -438,5 +438,15 @@
     "filename": "main-2026-12-28_nobody-signed-off.mp3",
     "duration_seconds": 1999,
     "file_size_bytes": 13609052
+  },
+  {
+    "guid": "digest-2026-12-28_whats-left-if-the-model-is-free",
+    "show": "digest",
+    "title": "What's Left If the Model Is Free",
+    "pub_date": "2026-12-28T07:15:00+01:00",
+    "description": "Running order: a founder marks their own AI predictions (agencies, software, what survives a better model); Claude's Explore page and ChatGPT's Skydive; writing with AI and an update on the \"AI slows developers\" study; the Stanley Quencher; Anthropic's agent hours; a UK data centre plan and a US data centre tax; quick rundown.",
+    "filename": "digest-2026-12-28_whats-left-if-the-model-is-free.mp3",
+    "duration_seconds": 579,
+    "file_size_bytes": 3824756
   }
 ]
