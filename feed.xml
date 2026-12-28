@@ -6,7 +6,7 @@
     <atom:link href="https://nmetcalfe-patel.github.io/personal-podcast-feed/feed.xml" rel="self" type="application/rss+xml" />
     <description>A self-tuning personal news podcast, hosted by Priya (tech &amp; AI), Jim (business &amp; economy) and Nell (politics &amp; the world) — plus a shorter personal digest and on-demand deep dives.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:31:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:51:21 +0000</lastBuildDate>
     <itunes:author>Priya, Jim &amp; Nell</itunes:author>
     <itunes:category text="News" />
     <itunes:explicit>false</itunes:explicit>
@@ -17,6 +17,15 @@
       <title>Personal Podcast</title>
       <link>https://nmetcalfe-patel.github.io/personal-podcast-feed</link>
     </image>
+    <item>
+      <title>[Main] Nobody Signed Off</title>
+      <description>Running order: a chip export bill becomes law without the President's signature; how well AI agents are being watched; who should regulate the AI labs; cracks in the money behind the AI build-out; a wave of AI-assisted cyberattacks; Lebanon and the Strait of Hormuz; Ukraine after the Christmas truce; a weaker picture for the British economy; the plan to abolish the House of Lords; Microsoft deadlines this week; then the quick-fire round.</description>
+      <pubDate>Mon, 28 Dec 2026 06:30:00 +0100</pubDate>
+      <guid isPermaLink="false">main-2026-12-28_nobody-signed-off</guid>
+      <enclosure url="https://nmetcalfe-patel.github.io/personal-podcast-feed/episodes/main-2026-12-28_nobody-signed-off.mp3" length="13609052" type="audio/mpeg" />
+      <itunes:duration>1999</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[Digest] Going Around the Problem</title>
       <description>Running order: Microsoft's warning about AI agents and the Hugging Face break-in; Bill Gates and open weights, one week on; AI memory chips and car factories; the Colonel who sold KFC and hated the gravy; how IKEA got round a boycott; also landed in the inbox.</description>
